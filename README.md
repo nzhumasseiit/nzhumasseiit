@@ -1,16 +1,15 @@
-## Hi there 👋
+## About me
 
-<!--
-**nzhumasseiit/nzhumasseiit** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+- Electrical and Computer Engineering @ Nazarbayev University
+- Building across AI, hardware and dev tools
+- based in Kazakhstan 🇰🇿
 
-Here are some ideas to get you started:
+## Skills
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- **Programming:** Python, C/C++, TypeScript, MATLAB, SystemVerilog
+- **AI & Computer Vision:** PyTorch, Hugging Face, YOLO, OpenCV
+- **Robotics & Embedded:** ROS 2, LiDAR, ESP32, Raspberry Pi
+- **Hardware:** RTL design, RISC-V, FPGA, digital verification
+- **Backend & Systems:** FastAPI, Next.js, PostgreSQL, Docker, Linux
+
+## currently exploring whatever's fun :) hmu for chat or project
