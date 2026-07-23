@@ -7,7 +7,7 @@
 ## Skills
 
 - **Programming:** Python, C/C++, TypeScript, MATLAB, SystemVerilog
-- **AI & Computer Vision:** PyTorch, Hugging Face, YOLO, OpenCV
+- **ML & Computer Vision:** PyTorch, Hugging Face, YOLO, OpenCV
 - **Robotics & Embedded:** ROS 2, LiDAR, ESP32, Raspberry Pi
 - **Hardware:** RTL design, RISC-V, FPGA, digital verification
 - **Backend & Systems:** FastAPI, Next.js, PostgreSQL, Docker, Linux
